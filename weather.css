@@ -1,0 +1,179 @@
+body{
+    background: url(Yash\ Weather\ app\ IMG.png);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: "Comfortaa", sans-serif;
+    color: white;
+}
+
+.searchBar {
+    height:10vh;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchBarDiv{
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+.inputfield{
+    width: 100%;
+    border-radius: 25px;
+    padding: 10px;
+    outline: none;
+}
+.searchIcon{
+    position: absolute;
+    right: 8px;
+    top: 5px;
+
+}
+.searchIcon:hover{
+    cursor: pointer;
+}
+.mainContentParentDiv{
+    height: 90vh;
+    flex-direction: row;
+}
+.leftDiv{
+    width:30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.leftchild{
+    background-color: rgba(212, 212, 212,0.4);
+    width: 85%;
+    height: 40vh;
+    margin: auto;
+    border-radius: 20px;
+    backdrop-filter: blur(11px);
+
+}
+.currentTemp h6{
+    font-size:large
+}
+
+#cityf{
+        font-size: xx-large;
+}
+#tempf{
+    font-size: x-large;
+}
+
+.rightDiv{
+    width: 70%;
+    height: 100%;
+    gap: 20px;
+    
+}
+.rightrow{
+    height: 27vh;
+    width: 100%;
+}
+
+.extrametric{
+    background-color: rgba(212, 212, 212,0.4);
+    padding: 5% 2%;
+    width: fit-content;
+    border-radius: 15px;
+    align-items: center;
+    backdrop-filter: blur(11px);
+
+}
+.rowtwodiv{
+    background-color: rgba(212, 212, 212,0.4);
+    backdrop-filter: blur(11px);
+    width: 45%;
+    height: 85%;
+    border-radius: 15px;
+}
+.todaytemp{
+    background-color: rgba(212, 212, 212,0.4);
+    width: fit-content;
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(11px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+
+}
+
+
+
+@media only screen and (max-width:767px) {
+    .leftDiv{
+         width: 100%;
+         height: 100%;
+         display: flex;
+         flex-direction: column;
+         gap: 50px;
+         margin-top: 15px;
+}
+    
+    .rightDiv{
+        width: 100%;
+    }
+
+
+
+
+    .mainContentParentDiv{
+    height: 90vh;
+    flex-direction: column;
+}
+.searchBar {
+ width: 100%;
+}
+.searchBarDiv{
+    width: 80%;
+    height: fit-content;
+    position: relative;
+}
+.rowone{
+    flex-wrap: wrap;
+    width: 85%;
+
+margin: auto;}
+
+.rowtwo{
+    flex-direction: column;
+    gap: 11px;
+    height: auto;
+}
+.rowtwodiv{
+    background-color: rgba(212, 212, 212,0.4);
+    backdrop-filter: blur(11px);
+    width: 85%;
+    height: 85%;
+    border-radius: 15px;
+
+
+}
+.rowthree{
+    width: 85%;
+    margin: auto;
+}
+
+
+.todaytempparentdiv{
+    width: 100%;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 15px;
+}
+    
+body{
+    background-attachment: fixed;
+}
+
+
+}
